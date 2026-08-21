@@ -94,7 +94,7 @@
             <div class="card-body d-flex justify-content-between align-items-center"> 
                 <div> 
                     <small class="text-muted"> On going Consultations </small> 
-                    <h2 class="mb-0 mt-1"> {{$todayconsultation}} </h2> 
+                    <h2 class="mb-0 mt-1">20</h2> 
                 </div> 
                 <div class="stat-icon"> 
                     <i class="fa-solid fa-user-plus fa-lg"></i> 

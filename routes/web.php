@@ -8,7 +8,7 @@ use App\Http\Controllers\ReceptionController;
 Route::get('/', function () {
     return view('welcome');
 });
-Route::post('/login', [AuthController::class, 'login'])
+Route::post('/welcome', [AuthController::class, 'login'])
 ->name('login.authenticate');
 
 //dashboard routes
